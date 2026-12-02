@@ -39,8 +39,8 @@ public class QLPhieuMuon extends QLThuVien {
             System.out.println("| 5) Xoa phieu muon                         |");
             System.out.println("| 6) Thong ke phieu muon                    |");
             System.out.println("| 7) Quan ly chi tiet cua 1 phieu muon      |");
-            System.out.println("| 9) Xem danh sach chi tiet phieu muon      |");
-            System.out.println("| 8) Tra sach                               |");
+            System.out.println("| 8) Xem danh sach chi tiet phieu muon      |");
+            System.out.println("| 9) Tra sach                               |");
             System.out.println("| 0) Thoat                                  |");
             System.out.println("+-------------------------------------------+");
             System.out.print("Nhap lua chon tu 0 - 9: ");
